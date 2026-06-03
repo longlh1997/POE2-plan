@@ -37,6 +37,7 @@
 - Damage không yêu cầu đứng im — DoT tự tick trong khi chạy
 - Scale mạnh vào late endgame qua "more" multiplier stacking
 - Không cần unique item để hoạt động
+- ✅ **[0.5 BUFF]** Miễn nhiễm với 2 nerf lớn nhất của patch: build không dùng Instant Leech (đã xóa hoàn toàn) và không stack ES Recharge (bị nerf 50–66%). ED Lich là một trong rất ít build được hưởng lợi tương đối từ 0.5.
 
 **Điểm yếu:**
 - Mid-game DPS thấp hơn cảm giác (chưa đủ "more" layers)
@@ -53,7 +54,7 @@ Passive tree không thể scale hiệu quả cả hai hướng cùng lúc:
 
 - Node **Minion Damage** không ảnh hưởng ED/Contagion của bạn
 - Node **Chaos Spell Damage** không ảnh hưởng sát thương của Skeleton Storm Mage/Warrior
-- **Weapon BiS** mâu thuẫn: Chaos DoT cần Sceptre có Spell/Chaos Damage, Minion cần `+Level of all Minion Skills`
+- **Weapon BiS** mâu thuẫn: Chaos DoT cần **Wand** có Spell/Chaos Damage, Minion cần `+Level of all Minion Skills`
 - Kết quả: cả hai đều yếu hơn build thuần
 
 ### So sánh Chaos DoT vs Minion Army trong 0.5
@@ -66,7 +67,7 @@ Passive tree không thể scale hiệu quả cả hai hướng cùng lúc:
 | Map clear speed | ✅ Rất nhanh | ✅ Nhanh |
 | Boss kill | ✅ Tốt (Bonestorm + Effigy) | 🟡 Trung bình |
 | Độ phức tạp | 🟡 Cần hiểu rotation | ✅ Đơn giản hơn |
-| Endgame ceiling | ✅ Cao nhất (Abyssal Lich) | 🟡 Trung bình |
+| Endgame ceiling | ✅ Cao (Regular Lich đủ T15+) | 🟡 Trung bình |
 
 ---
 
@@ -123,6 +124,8 @@ Kẻ thù không thể đuổi kịp → thay thế hoàn toàn vai trò minion 
 
 Toàn bộ gear ưu tiên ES. Mục tiêu cuối game: 10.000+ ES.
 
+> ⚠ **[0.5 NERF]** ES Recharge nodes trên passive tree bị nerf 50–66%. Intelligence armor bases không còn roll được ES Recharge mods. Tuy nhiên ED Lich không phụ thuộc vào ES Recharge stacking như các build khác — Convalescence là nguồn recovery chính và không bị ảnh hưởng.
+
 ### Lớp 3 — Eternal Life (Ascendancy)
 
 Life không thể thay đổi khi còn ES → có một HP pool khổng lồ trước khi life bị chạm.
@@ -148,9 +151,7 @@ Lấy theo đúng thứ tự sau:
 | 3 | **Eldritch Empowerment** | ×1.30 more Chaos damage. **Chỉ lấy sau khi đã full ES setup.** Nếu lấy sớm sẽ bị lock out casting khi ES cạn. |
 | 4 | **Crystalline Phylactery** | Nhân đôi effect của jewel cắm vào. Mạnh hơn tùy quality jewel có được. |
 
-> **Abyssal Lich (Hidden Ascendancy):** Mở khóa sau khi giết Kulemak ở T14+ Maps.  
-> Chuyển sang Physical spell scaling thay Chaos. Tankiest option trong game.  
-> Viable cho HC/HCSSF. Xem xét khi đã stable endgame.
+> ⚠ **Abyssal Lich (Hidden Ascendancy):** Mở khóa sau khi giết Kulemak ở T14+ Maps. **Không phải bước tiếp theo của build này.** Xem **Section 13** để hiểu tại sao.
 
 ---
 
@@ -203,6 +204,7 @@ Lấy theo đúng thứ tự sau:
 3. Execute III
 
 > Channel đến tối đa spike rồi release vào boss = burst lớn nhất.
+> **[0.5 CHANGES]** Bonestorm không còn Sustained tag — kiểm tra lại support gems nếu dùng support yêu cầu tag này. **BUFF:** Có thể reposition (di chuyển) trong khi đang channel Bonestorm — không cần đứng yên hoàn toàn.
 
 ---
 
@@ -269,8 +271,8 @@ Lấy theo đúng thứ tự sau:
 | 3 | Melding | ES | Sau khi có ES gear đầu tiên |
 | 3 | Heavy Buffer | ES | Kết hợp với Eternal Life + Atziri's Disdain |
 | 3 | Patient Barrier | ES | ES defense và mitigation |
-| 3 | Essence Infusion | ES recharge | Mục tiêu: delay ≤ 1 giây |
-| 3 | Quick Response | ES recharge | Mục tiêu: rate ≥ 1000/s |
+| 3 | Essence Infusion | ES recharge | **[0.5 NERF]** Nodes bị giảm 50–66%. Mục tiêu delay ≤ 2 giây là thực tế hơn. |
+| 3 | Quick Response | ES recharge | **[0.5 NERF]** Rate giảm đáng kể. Convalescence quan trọng hơn bao giờ hết. |
 | 4 | Whispers of Doom | Utility | Cho phép apply 2 curse cùng lúc (TC + Despair) |
 | 4 | Curse area nodes | Curse AoE | Tăng range Blasphemy TC và Despair |
 | 5 | Wither Away | Wither | "Flat damage ẩn" lớn nhất. Kết hợp với jewel Wither effect. |
@@ -381,6 +383,8 @@ Contagion auto-target enemy đang có ED debuff. Khi enemy chết, DoT spread.
 
 ES cao nhất có thể → `+Spirit` → Resistances
 
+> ⚠ **[0.5 NERF]** Intelligence armor bases không còn roll được ES Recharge mods. Chỉ lấy ES Recharge từ passive tree.
+
 ### Helmet
 
 ES → Resistances (nếu dùng Atziri's Disdain thì slot này BiS cho survivability)
@@ -427,6 +431,7 @@ ES → Resistances (nếu dùng Atziri's Disdain thì slot này BiS cho survivab
 ### Mid Maps (T8–T12) — Low Life transition
 
 - Equip Atziri's Disdain → trigger Low Life mechanic
+- **Cơ chế trigger Low Life:** Tháo hết ES gear → dùng Incinerate + Lifetap support để tiêu life xuống dưới 35% → trang bị lại ES gear → Eternal Life lock life ở mức Low Life
 - Lấy Eldritch Empowerment (Ascendancy node 3)
 - Thêm Ravenous Swarm vào Set 1 khi đủ Spirit
 - Passive: Wither Away + Whispers of Doom + Jewel sockets
