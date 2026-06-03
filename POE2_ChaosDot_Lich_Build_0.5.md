@@ -19,6 +19,7 @@
 10. [Rotation](#10-rotation)
 11. [Gear Priority](#11-gear-priority)
 12. [Giai đoạn phát triển build](#12-giai-đoạn-phát-triển-build)
+13. [Abyssal Lich — Hiểu đúng để không chuyển nhầm](#13-abyssal-lich--hiểu-đúng-để-không-chuyển-nhầm)
 
 ---
 
@@ -438,9 +439,58 @@ ES → Resistances (nếu dùng Atziri's Disdain thì slot này BiS cho survivab
 - Weapon Set 2: Curse snapshot nodes (Master of Hexes, Lingering Whispers)
 - Mục tiêu ES: 10.000+
 
-### Abyssal Lich (Post T14 — Hidden Ascendancy)
+---
 
-Giết Kulemak → unlock Abyssal Lich. Chuyển sang Physical spell scaling, tankiest option trong game. Viable HC/HCSSF.
+## 13. Abyssal Lich — Hiểu đúng để không chuyển nhầm
+
+### ⚠ Abyssal Lich KHÔNG phải bước tiếp theo của Chaos DoT build
+
+Đây là lỗi phổ biến nhất khi đọc các guide. Abyssal Lich là một **build riêng hoàn toàn**, không phải upgrade của ED Chaos DoT.
+
+### Sự khác biệt cốt lõi: Rupture the Soul vs Rupture the Flesh
+
+| | Regular Lich | Abyssal Lich |
+|---|---|---|
+| Node | **Rupture the Soul** | **Rupture the Flesh** |
+| Explosion type | **Chaos** damage | **Physical** damage |
+| Scale với | Chaos damage nodes & gear | Physical damage nodes & gear |
+
+### Với Chaos DoT build: Rupture the Soul mới đúng
+
+Vụ nổ từ Rupture the Soul deal `25% max life của enemy dưới dạng Chaos damage`.
+
+Công thức scale:
+```
+Explosion = 25% enemy max life
+    × (1 + Σ % increased Chaos Damage từ passive)
+    × (1 + Chaos Damage từ gear)
+    × Π (Despair, Wither stacks, Eldritch Empowerment...)
+```
+
+Toàn bộ investment Chaos của bạn — passive nodes, gear, Wither, Despair — đều khuếch đại vụ nổ. Rupture the Soul là nguồn AoE clear free, scale cùng build.
+
+### Nếu chuyển Abyssal Lich mà không rebuild gear/passive
+
+```
+Explosion = 25% enemy max life (Physical)
+    × (1 + 0% Physical nodes)   ← bạn không có
+    × (1 + 0% Physical gear)    ← bạn cũng không có
+= chỉ đúng 25% max life flat, không được khuếch đại
+```
+
+Vụ nổ vẫn xảy ra vì 25% max life không nhỏ, nhưng **bỏ phí toàn bộ scaling potential** của ascendancy node đó.
+
+### Khi nào Abyssal Lich có ý nghĩa?
+
+Abyssal Lich hợp lý **chỉ khi** bạn rebuild toàn bộ sang Physical spell scaling:
+
+- Thay ED/Contagion bằng Physical spell chính (Bonestorm, Entangle...)
+- Đổi toàn bộ passive nodes sang Physical Spell Damage
+- Đổi gear sang Physical Spell Damage thay Chaos Damage
+- Lấy Chaos Inoculation (immune Chaos) → giải phóng gear affixes
+- Steward of Kulemak (node Abyssal Lich) tự cast lại spell bằng Power Charge → double Bonestorm
+
+**Kết luận:** Nếu bạn đang chơi Chaos DoT, hãy **ở lại Regular Lich**. Rupture the Soul scale với toàn bộ Chaos investment của bạn và đây là đúng design của build.
 
 ---
 
